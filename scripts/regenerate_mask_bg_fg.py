@@ -61,8 +61,8 @@ def main() -> None:
     parser.add_argument(
         "--root",
         type=Path,
-        default=_SCRIPT_DIR,
-        help="Dataset root containing style subfolders (default: directory of this script).",
+        default=_SCRIPT_DIR.parent / "TF-ICON Test Benchmark",
+        help="Dataset root containing style subfolders (default: <repo_root>/TF-ICON Test Benchmark).",
     )
     parser.add_argument(
         "--layout",
