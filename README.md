@@ -161,3 +161,13 @@ If you find this work useful for your research, please consider citing our paper
 ## Acknowledgments
 
 This evaluation suite builds on [TF-ICON](https://github.com/Shilin-LU/TF-ICON), [CSD](https://github.com/learn2phoenix/CSD), [DINOv2](https://github.com/facebookresearch/dinov2), [CLIP](https://github.com/openai/CLIP), and [LPIPS](https://github.com/richzhang/PerceptualSimilarity).
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=lclichen%2Fstylecom-eval&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lclichen/stylecom-eval&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lclichen/stylecom-eval&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lclichen/stylecom-eval&type=date&legend=top-left" />
+ </picture>
+</a>
