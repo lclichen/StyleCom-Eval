@@ -1,0 +1,41 @@
+# Python & notebook caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments & OS files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Download caches & build metadata
+.cache/
+.lock/
+._____temp/
+build/
+*.egg-info/
+
+# Pretrained weights & model hubs
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.msgpack
+*.incomplete
+*.mdl
+checkpoints/
+modelscope_hub/
+
+# Benchmark data, method outputs & evaluation logs
+TF-ICON Test Benchmark/
+method_comparison/
+bg_quality_results*/
+clip_eval_results_standard*/
+csd_results*/
+dino_fg_patch_selfsim_*/

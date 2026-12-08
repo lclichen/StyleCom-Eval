@@ -1,0 +1,281 @@
+[
+  {
+    "id": 0,
+    "prompt": "a pencil drawing of a sheep in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0000 a pencil drawing of a sheep in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0000 a pencil drawing of a sheep in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0000 a pencil drawing of a sheep in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0000 a pencil drawing of a sheep in the sunset/fg35_63d22cda1f5b66e8e5aca776.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0000 a pencil drawing of a sheep in the sunset/fg35_mask.png"
+  },
+  {
+    "id": 1,
+    "prompt": "a pencil drawing of a dog in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0001 a pencil drawing of a dog in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0001 a pencil drawing of a dog in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0001 a pencil drawing of a dog in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0001 a pencil drawing of a dog in the sunset/fg92_63d9d6c9b82cf5cb1db05fda.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0001 a pencil drawing of a dog in the sunset/fg92_mask.png"
+  },
+  {
+    "id": 2,
+    "prompt": "a pencil drawing of a tortoise in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0002 a pencil drawing of a tortoise in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0002 a pencil drawing of a tortoise in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0002 a pencil drawing of a tortoise in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0002 a pencil drawing of a tortoise in the sunset/fg97_63d9d115b82cf5cb1daf69a3.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0002 a pencil drawing of a tortoise in the sunset/fg97_mask.png"
+  },
+  {
+    "id": 3,
+    "prompt": "a pencil drawing of a puppy lying in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0003 a pencil drawing of a puppy lying in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0003 a pencil drawing of a puppy lying in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0003 a pencil drawing of a puppy lying in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0003 a pencil drawing of a puppy lying in the sunset/fg100_63d9d13eb82cf5cb1daf70f2.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0003 a pencil drawing of a puppy lying in the sunset/fg100_mask.png"
+  },
+  {
+    "id": 4,
+    "prompt": "a pencil drawing of a panda in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0004 a pencil drawing of a panda in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0004 a pencil drawing of a panda in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0004 a pencil drawing of a panda in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0004 a pencil drawing of a panda in the sunset/fg_63d9f84cb82cf5cb1db5cec0.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0004 a pencil drawing of a panda in the sunset/fg_63d9f84cb82cf5cb1db5cec0_mask.png"
+  },
+  {
+    "id": 5,
+    "prompt": "a pencil drawing of a cat walking in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0005 a pencil drawing of a cat walking in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0005 a pencil drawing of a cat walking in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0005 a pencil drawing of a cat walking in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0005 a pencil drawing of a cat walking in the sunset/fg104_63d9d1adb82cf5cb1daf8499.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0005 a pencil drawing of a cat walking in the sunset/fg104_mask.png"
+  },
+  {
+    "id": 6,
+    "prompt": "a pencil drawing of an elephant in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0006 a pencil drawing of an elephant in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0006 a pencil drawing of an elephant in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0006 a pencil drawing of an elephant in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0006 a pencil drawing of an elephant in the sunset/fg106_63d9d1deb82cf5cb1daf8d31.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0006 a pencil drawing of an elephant in the sunset/fg106_mask.png"
+  },
+  {
+    "id": 7,
+    "prompt": "a pencil drawing of a squirrel in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0007 a pencil drawing of a squirrel in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0007 a pencil drawing of a squirrel in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0007 a pencil drawing of a squirrel in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0007 a pencil drawing of a squirrel in the sunset/fg112_63d9d2d8b82cf5cb1dafb945.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0007 a pencil drawing of a squirrel in the sunset/fg112_mask.png"
+  },
+  {
+    "id": 8,
+    "prompt": "a pencil drawing of a fox in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0008 a pencil drawing of a fox in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0008 a pencil drawing of a fox in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0008 a pencil drawing of a fox in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0008 a pencil drawing of a fox in the sunset/fg34_63d22a811f5b66e8e5ac2969.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0008 a pencil drawing of a fox in the sunset/fg34_mask.png"
+  },
+  {
+    "id": 9,
+    "prompt": "a pencil drawing of a panda in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0009 a pencil drawing of a panda in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0009 a pencil drawing of a panda in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0009 a pencil drawing of a panda in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0009 a pencil drawing of a panda in the sunset/fg_63da169fb82cf5cb1dbae94e.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0009 a pencil drawing of a panda in the sunset/fg_63da169fb82cf5cb1dbae94e_mask.png"
+  },
+  {
+    "id": 10,
+    "prompt": "a pencil drawing of a puppy in the sunset",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0010 a pencil drawing of a puppy in the sunset/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0010 a pencil drawing of a puppy in the sunset/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0010 a pencil drawing of a puppy in the sunset/bg52.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0010 a pencil drawing of a puppy in the sunset/fg01.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0010 a pencil drawing of a puppy in the sunset/fg01_mask.png"
+  },
+  {
+    "id": 11,
+    "prompt": "a pencil drawing of a hamburger and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0011 a pencil drawing of a hamburger and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0011 a pencil drawing of a hamburger and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0011 a pencil drawing of a hamburger and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0011 a pencil drawing of a hamburger and other food, gray tone/fg10_63d22a7f1f5b66e8e5ac28f7.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0011 a pencil drawing of a hamburger and other food, gray tone/fg10_mask.jpg"
+  },
+  {
+    "id": 12,
+    "prompt": "a pencil drawing of a roast Chicken and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0012 a pencil drawing of a roast Chicken and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0012 a pencil drawing of a roast Chicken and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0012 a pencil drawing of a roast Chicken and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0012 a pencil drawing of a roast Chicken and other food, gray tone/fg37_63d22a7e1f5b66e8e5ac28cc.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0012 a pencil drawing of a roast Chicken and other food, gray tone/fg37_mask.png"
+  },
+  {
+    "id": 13,
+    "prompt": "a pencil drawing of a piece of bread and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0013 a pencil drawing of a piece of bread and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0013 a pencil drawing of a piece of bread and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0013 a pencil drawing of a piece of bread and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0013 a pencil drawing of a piece of bread and other food, gray tone/fg12_63d22c551f5b66e8e5ac8b10.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0013 a pencil drawing of a piece of bread and other food, gray tone/fg12_mask.png"
+  },
+  {
+    "id": 14,
+    "prompt": "a pencil drawing of a croissant and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0014 a pencil drawing of a croissant and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0014 a pencil drawing of a croissant and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0014 a pencil drawing of a croissant and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0014 a pencil drawing of a croissant and other food, gray tone/fg41_63d22bdd1f5b66e8e5ac718d.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0014 a pencil drawing of a croissant and other food, gray tone/fg41_mask.png"
+  },
+  {
+    "id": 15,
+    "prompt": "a pencil drawing of a waffle and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0015 a pencil drawing of a waffle and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0015 a pencil drawing of a waffle and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0015 a pencil drawing of a waffle and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0015 a pencil drawing of a waffle and other food, gray tone/fg43_63d22aa41f5b66e8e5ac30b1.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0015 a pencil drawing of a waffle and other food, gray tone/fg43_mask.png"
+  },
+  {
+    "id": 16,
+    "prompt": "a pencil drawing of a burrito and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0016 a pencil drawing of a burrito and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0016 a pencil drawing of a burrito and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0016 a pencil drawing of a burrito and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0016 a pencil drawing of a burrito and other food, gray tone/fg45_63d22c291f5b66e8e5ac81e7.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0016 a pencil drawing of a burrito and other food, gray tone/fg45_mask.png"
+  },
+  {
+    "id": 17,
+    "prompt": "a pencil drawing of a muffin and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0017 a pencil drawing of a muffin and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0017 a pencil drawing of a muffin and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0017 a pencil drawing of a muffin and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0017 a pencil drawing of a muffin and other food, gray tone/fg46_63d22cf51f5b66e8e5acad3a.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0017 a pencil drawing of a muffin and other food, gray tone/fg46_mask.png"
+  },
+  {
+    "id": 18,
+    "prompt": "a pencil drawing of a cup of coffee and other food, gray tone",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0018 a pencil drawing of a cup of coffee and other food, gray tone/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0018 a pencil drawing of a cup of coffee and other food, gray tone/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0018 a pencil drawing of a cup of coffee and other food, gray tone/bg50.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0018 a pencil drawing of a cup of coffee and other food, gray tone/fg48_63d22ab01f5b66e8e5ac332b.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0018 a pencil drawing of a cup of coffee and other food, gray tone/fg48_mask.png"
+  },
+  {
+    "id": 19,
+    "prompt": "a pencil drawing of a castle in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0019 a pencil drawing of a castle in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0019 a pencil drawing of a castle in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0019 a pencil drawing of a castle in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0019 a pencil drawing of a castle in the distance, black and white painting/fg64_63d22cb71f5b66e8e5aca045.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0019 a pencil drawing of a castle in the distance, black and white painting/fg64_mask.png"
+  },
+  {
+    "id": 20,
+    "prompt": "a pencil drawing of buildings in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0020 a pencil drawing of buildings in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0020 a pencil drawing of buildings in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0020 a pencil drawing of buildings in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0020 a pencil drawing of buildings in the distance, black and white painting/fg65_63d22bbb1f5b66e8e5ac6aee.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0020 a pencil drawing of buildings in the distance, black and white painting/fg65_mask.png"
+  },
+  {
+    "id": 21,
+    "prompt": "a pencil drawing of skyscrapers in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0021 a pencil drawing of skyscrapers in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0021 a pencil drawing of skyscrapers in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0021 a pencil drawing of skyscrapers in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0021 a pencil drawing of skyscrapers in the distance, black and white painting/fg81_63d9d1c1b82cf5cb1daf881b.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0021 a pencil drawing of skyscrapers in the distance, black and white painting/fg81_mask.png"
+  },
+  {
+    "id": 22,
+    "prompt": "a pencil drawing of an eiffel tower in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0022 a pencil drawing of an eiffel tower in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0022 a pencil drawing of an eiffel tower in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0022 a pencil drawing of an eiffel tower in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0022 a pencil drawing of an eiffel tower in the distance, black and white painting/fg82.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0022 a pencil drawing of an eiffel tower in the distance, black and white painting/fg82_mask.png"
+  },
+  {
+    "id": 23,
+    "prompt": "a pencil drawing of a building in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0023 a pencil drawing of a building in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0023 a pencil drawing of a building in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0023 a pencil drawing of a building in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0023 a pencil drawing of a building in the distance, black and white painting/fg83_63d9d502b82cf5cb1db01877.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0023 a pencil drawing of a building in the distance, black and white painting/fg83_mask.png"
+  },
+  {
+    "id": 24,
+    "prompt": "a pencil drawing of a shopping mall in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0024 a pencil drawing of a shopping mall in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0024 a pencil drawing of a shopping mall in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0024 a pencil drawing of a shopping mall in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0024 a pencil drawing of a shopping mall in the distance, black and white painting/fg84_63d9d223b82cf5cb1daf9918.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0024 a pencil drawing of a shopping mall in the distance, black and white painting/fg84_mask.png"
+  },
+  {
+    "id": 25,
+    "prompt": "a pencil drawing of a car and a willow, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0025 a pencil drawing of a car and a willow, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0025 a pencil drawing of a car and a willow, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0025 a pencil drawing of a car and a willow, black and white painting/bg51.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0025 a pencil drawing of a car and a willow, black and white painting/fg124.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0025 a pencil drawing of a car and a willow, black and white painting/fg124_mask.png"
+  },
+  {
+    "id": 26,
+    "prompt": "a pencil drawing of a car and a willow, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0026 a pencil drawing of a car and a willow, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0026 a pencil drawing of a car and a willow, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0026 a pencil drawing of a car and a willow, black and white painting/bg51.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0026 a pencil drawing of a car and a willow, black and white painting/fg123.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0026 a pencil drawing of a car and a willow, black and white painting/fg123_mask.png"
+  },
+  {
+    "id": 27,
+    "prompt": "a pencil drawing of a car and a willow, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0027 a pencil drawing of a car and a willow, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0027 a pencil drawing of a car and a willow, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0027 a pencil drawing of a car and a willow, black and white painting/bg51.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0027 a pencil drawing of a car and a willow, black and white painting/fg_63d9d0ebb82cf5cb1daf626f.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0027 a pencil drawing of a car and a willow, black and white painting/fg_63d9d0ebb82cf5cb1daf626f_mask.png"
+  },
+  {
+    "id": 28,
+    "prompt": "a pencil drawing of a car and a willow, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0028 a pencil drawing of a car and a willow, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0028 a pencil drawing of a car and a willow, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0028 a pencil drawing of a car and a willow, black and white painting/bg51.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0028 a pencil drawing of a car and a willow, black and white painting/fg125.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0028 a pencil drawing of a car and a willow, black and white painting/fg125_mask.png"
+  },
+  {
+    "id": 29,
+    "prompt": "a pencil drawing of a microwave oven on a shelf, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0029 a pencil drawing of a microwave oven on a shelf, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0029 a pencil drawing of a microwave oven on a shelf, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0029 a pencil drawing of a microwave oven on a shelf, black and white painting/bg47.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0029 a pencil drawing of a microwave oven on a shelf, black and white painting/fg_63d9d43ab82cf5cb1daff7a8.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0029 a pencil drawing of a microwave oven on a shelf, black and white painting/fg_63d9d43ab82cf5cb1daff7a8_mask.png"
+  },
+  {
+    "id": 30,
+    "prompt": "a pencil drawing of a castle in the distance, black and white painting",
+    "background_mask": "TF-ICON Test Benchmark/Real-Sketch/0030 a pencil drawing of a castle in the distance, black and white painting/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Sketch/0030 a pencil drawing of a castle in the distance, black and white painting/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Sketch/0030 a pencil drawing of a castle in the distance, black and white painting/bg48.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Sketch/0030 a pencil drawing of a castle in the distance, black and white painting/fg24_63d22ad01f5b66e8e5ac3988_skyscraper.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Sketch/0030 a pencil drawing of a castle in the distance, black and white painting/fg24_mask.png"
+  }
+]

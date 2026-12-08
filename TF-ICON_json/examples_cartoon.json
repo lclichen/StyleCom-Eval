@@ -1,0 +1,245 @@
+[
+  {
+    "id": 0,
+    "prompt": "a cartoon animation of a sheep in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0000 a cartoon animation of a sheep in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0000 a cartoon animation of a sheep in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0000 a cartoon animation of a sheep in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0000 a cartoon animation of a sheep in the forest/fg35_63d22cda1f5b66e8e5aca776.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0000 a cartoon animation of a sheep in the forest/fg35_mask.png"
+  },
+  {
+    "id": 1,
+    "prompt": "a cartoon animation of a panda in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0001 a cartoon animation of a panda in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0001 a cartoon animation of a panda in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0001 a cartoon animation of a panda in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0001 a cartoon animation of a panda in the forest/fg_63da0b9bb82cf5cb1db90534.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0001 a cartoon animation of a panda in the forest/fg_63da0b9bb82cf5cb1db90534_mask.png"
+  },
+  {
+    "id": 2,
+    "prompt": " a cartoon animation of a sheep in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0002  a cartoon animation of a sheep in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0002  a cartoon animation of a sheep in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0002  a cartoon animation of a sheep in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0002  a cartoon animation of a sheep in the forest/fg99_63d9d178b82cf5cb1daf7b1a.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0002  a cartoon animation of a sheep in the forest/fg99_mask.png"
+  },
+  {
+    "id": 3,
+    "prompt": " a cartoon animation of an ostrich in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0003  a cartoon animation of an ostrich in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0003  a cartoon animation of an ostrich in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0003  a cartoon animation of an ostrich in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0003  a cartoon animation of an ostrich in the forest/fg101_63d9d198b82cf5cb1daf80ad.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0003  a cartoon animation of an ostrich in the forest/fg101_mask.png"
+  },
+  {
+    "id": 4,
+    "prompt": " a cartoon animation of a squirrel in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0004  a cartoon animation of a squirrel in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0004  a cartoon animation of a squirrel in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0004  a cartoon animation of a squirrel in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0004  a cartoon animation of a squirrel in the forest/fg112_63d9d2d8b82cf5cb1dafb945.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0004  a cartoon animation of a squirrel in the forest/fg112_mask.png"
+  },
+  {
+    "id": 5,
+    "prompt": " a cartoon animation of a goose in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0005  a cartoon animation of a goose in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0005  a cartoon animation of a goose in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0005  a cartoon animation of a goose in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0005  a cartoon animation of a goose in the forest/fg116_63d9d3e1b82cf5cb1dafe81a.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0005  a cartoon animation of a goose in the forest/fg116_mask.png"
+  },
+  {
+    "id": 6,
+    "prompt": " a cartoon animation of a fox in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0006  a cartoon animation of a fox in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0006  a cartoon animation of a fox in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0006  a cartoon animation of a fox in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0006  a cartoon animation of a fox in the forest/fg34_63d22a811f5b66e8e5ac2969.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0006  a cartoon animation of a fox in the forest/fg34_mask.png"
+  },
+  {
+    "id": 7,
+    "prompt": " a cartoon animation of a panda in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0007  a cartoon animation of a panda in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0007  a cartoon animation of a panda in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0007  a cartoon animation of a panda in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0007  a cartoon animation of a panda in the forest/fg_63da169fb82cf5cb1dbae94e.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0007  a cartoon animation of a panda in the forest/fg_63da169fb82cf5cb1dbae94e_mask.png"
+  },
+  {
+    "id": 8,
+    "prompt": " a cartoon animation of a panda in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0008  a cartoon animation of a panda in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0008  a cartoon animation of a panda in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0008  a cartoon animation of a panda in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0008  a cartoon animation of a panda in the forest/fg_63da0587b82cf5cb1db7fef0_2.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0008  a cartoon animation of a panda in the forest/fg_63da0587b82cf5cb1db7fef0_2_mask.png"
+  },
+  {
+    "id": 9,
+    "prompt": " a cartoon animation of a puppy in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0009  a cartoon animation of a puppy in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0009  a cartoon animation of a puppy in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0009  a cartoon animation of a puppy in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0009  a cartoon animation of a puppy in the forest/fg01.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0009  a cartoon animation of a puppy in the forest/fg01_mask.png"
+  },
+  {
+    "id": 10,
+    "prompt": " a cartoon animation of an elephant in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0010  a cartoon animation of an elephant in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0010  a cartoon animation of an elephant in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0010  a cartoon animation of an elephant in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0010  a cartoon animation of an elephant in the forest/fg04.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0010  a cartoon animation of an elephant in the forest/fg04_mask.png"
+  },
+  {
+    "id": 11,
+    "prompt": " a cartoon animation of a white fox in the forest",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0011  a cartoon animation of a white fox in the forest/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0011  a cartoon animation of a white fox in the forest/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0011  a cartoon animation of a white fox in the forest/bg58.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0011  a cartoon animation of a white fox in the forest/fg07_63d22abc1f5b66e8e5ac35c2.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0011  a cartoon animation of a white fox in the forest/fg07_mask.png"
+  },
+  {
+    "id": 12,
+    "prompt": "a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0012 a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0012 a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0012 a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0012 a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee/fg10_63d22a7f1f5b66e8e5ac28f7.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0012 a cartoon animation of a hamburger, a croissant, a piece of bread and a cup of coffee/fg10_mask.jpg"
+  },
+  {
+    "id": 13,
+    "prompt": "a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0013 a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0013 a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0013 a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0013 a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee/fg37_63d22a7e1f5b66e8e5ac28cc.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0013 a cartoon animation of a roast Chicken, a croissant, a piece of bread and a cup of coffee/fg37_mask.png"
+  },
+  {
+    "id": 14,
+    "prompt": "a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0014 a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0014 a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0014 a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0014 a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee/fg38_63d22ac61f5b66e8e5ac37b2.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0014 a cartoon animation of a cake, a croissant, a piece of bread and a cup of coffee/fg38_mask.png"
+  },
+  {
+    "id": 15,
+    "prompt": "a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0015 a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0015 a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0015 a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0015 a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee/fg41_63d22bdd1f5b66e8e5ac718d.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0015 a cartoon animation of a croissant, a croissant, a piece of bread and a cup of coffee/fg41_mask.png"
+  },
+  {
+    "id": 16,
+    "prompt": "a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0016 a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0016 a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0016 a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0016 a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee/fg43_63d22aa41f5b66e8e5ac30b1.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0016 a cartoon animation of a waffle, a croissant, a piece of bread and a cup of coffee/fg43_mask.png"
+  },
+  {
+    "id": 17,
+    "prompt": "a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0017 a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0017 a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0017 a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0017 a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee/fg46_63d22cf51f5b66e8e5acad3a.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0017 a cartoon animation of a muffin, a croissant, a piece of bread and a cup of coffee/fg46_mask.png"
+  },
+  {
+    "id": 18,
+    "prompt": "a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0018 a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0018 a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0018 a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee/bg54.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0018 a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee/fg52_63d22b891f5b66e8e5ac6077.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0018 a cartoon animation of a teapot, a croissant, a piece of bread and a cup of coffee/fg52_mask.png"
+  },
+  {
+    "id": 19,
+    "prompt": "a cartoon animation of a castle and buildings",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0019 a cartoon animation of a castle and buildings/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0019 a cartoon animation of a castle and buildings/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0019 a cartoon animation of a castle and buildings/bg55.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0019 a cartoon animation of a castle and buildings/fg24_63d22ad01f5b66e8e5ac3988_skyscraper.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0019 a cartoon animation of a castle and buildings/fg24_mask.png"
+  },
+  {
+    "id": 20,
+    "prompt": "a cartoon animation of a castle in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0020 a cartoon animation of a castle in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0020 a cartoon animation of a castle in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0020 a cartoon animation of a castle in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0020 a cartoon animation of a castle in the distance/fg24_63d22ad01f5b66e8e5ac3988_skyscraper.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0020 a cartoon animation of a castle in the distance/fg24_mask.png"
+  },
+  {
+    "id": 21,
+    "prompt": "a cartoon animation of buildings in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0021 a cartoon animation of buildings in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0021 a cartoon animation of buildings in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0021 a cartoon animation of buildings in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0021 a cartoon animation of buildings in the distance/fg65_63d22bbb1f5b66e8e5ac6aee.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0021 a cartoon animation of buildings in the distance/fg65_mask.png"
+  },
+  {
+    "id": 22,
+    "prompt": "a cartoon animation of buildings in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0022 a cartoon animation of buildings in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0022 a cartoon animation of buildings in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0022 a cartoon animation of buildings in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0022 a cartoon animation of buildings in the distance/fg66_63d22b3b1f5b66e8e5ac4ff4.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0022 a cartoon animation of buildings in the distance/fg66_mask.png"
+  },
+  {
+    "id": 23,
+    "prompt": "a cartoon animation of a building in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0023 a cartoon animation of a building in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0023 a cartoon animation of a building in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0023 a cartoon animation of a building in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0023 a cartoon animation of a building in the distance/fg83_63d9d502b82cf5cb1db01877.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0023 a cartoon animation of a building in the distance/fg83_mask.png"
+  },
+  {
+    "id": 24,
+    "prompt": "a cartoon animation of an eiffel tower in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0024 a cartoon animation of an eiffel tower in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0024 a cartoon animation of an eiffel tower in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0024 a cartoon animation of an eiffel tower in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0024 a cartoon animation of an eiffel tower in the distance/fg82.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0024 a cartoon animation of an eiffel tower in the distance/fg82_mask.png"
+  },
+  {
+    "id": 25,
+    "prompt": "a cartoon animation of a shopping mall in the distance",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0025 a cartoon animation of a shopping mall in the distance/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0025 a cartoon animation of a shopping mall in the distance/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0025 a cartoon animation of a shopping mall in the distance/bg59.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0025 a cartoon animation of a shopping mall in the distance/fg84_63d9d223b82cf5cb1daf9918.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0025 a cartoon animation of a shopping mall in the distance/fg84_mask.png"
+  },
+  {
+    "id": 26,
+    "prompt": "a cartoon animation of a cabinet",
+    "background_mask": "TF-ICON Test Benchmark/Real-Cartoon/0026 a cartoon animation of a cabinet/mask_bg_fg.jpg",
+    "blend_image": "TF-ICON Test Benchmark/Real-Cartoon/0026 a cartoon animation of a cabinet/cp_bg_fg.jpg",
+    "background_image": "TF-ICON Test Benchmark/Real-Cartoon/0026 a cartoon animation of a cabinet/bg53.png",
+    "ref_image": "TF-ICON Test Benchmark/Real-Cartoon/0026 a cartoon animation of a cabinet/fg69_63d22b5a1f5b66e8e5ac567b.jpg",
+    "ref_mask": "TF-ICON Test Benchmark/Real-Cartoon/0026 a cartoon animation of a cabinet/fg69_mask.png"
+  }
+]
