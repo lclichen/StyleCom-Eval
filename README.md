@@ -6,7 +6,7 @@ Training code, inference pipeline, and the **OpenImages-Style-600k** dataset are
 
 ## Metrics
 
-StyleCom evaluates cross-domain image composition along five quantitative metrics. Let $I_c$ denote the generated composite, $I_b$ the input background, $F$ the foreground mask, $M_{bg} = 1 - F$ the background region, and $p$ the text prompt.
+StyleCom evaluates cross-domain image composition along five quantitative metrics. Let $`I_c`$ denote the generated composite, $`I_b`$ the input background, $`F`$ the foreground mask, $`M_{bg} = 1 - F`$ the background region, and $`p`$ the text prompt.
 
 | Metric | Measures | Script | Direction |
 |---|---|---|---|
@@ -61,14 +61,19 @@ StyleCom-Eval/
 ├── clip_text_eval.sh                           # Shell wrapper for CLIP-T
 ├── dino_patch_selfsim_for_standard_format.py   # DINO-fg patch self-similarity
 ├── bg_quality_eval.py / bg_quality_eval.sh     # SSIM-bg and LPIPS-bg
-├── standard_format.py                          # Normalize method outputs to flat benchmark layout
+├── standard_format.py                          # Optional helper to normalize baseline outputs
 ├── CSD/                                        # Minimal CSD ViT-L model definitions
 ├── TF-ICON_json/                               # Split manifests (Cartoon, Painting, Sketch)
 ├── scripts/
 │   ├── download_clip.sh                        # Download CLIP ViT-B/32 weights (ModelScope)
 │   ├── download_csd.sh                         # Download CSD-ViT-L weights (ModelScope)
 │   └── regenerate_mask_bg_fg.py                # Regenerate mask_bg_fg_fix.png from TF-ICON masks
-└── requirements.txt
+├── requirements.txt
+├── LICENSE
+├── TF-ICON Test Benchmark/                     # (git-ignored) Benchmark data placed during setup
+├── method_comparison/                          # (git-ignored) Per-method generated images
+├── checkpoints/                                # (git-ignored) CSD-ViT-L and DINOv2 weights
+└── modelscope_hub/                             # (git-ignored) CLIP weights from ModelScope
 ```
 
 ## Installation
@@ -88,10 +93,12 @@ pip install git+https://github.com/openai/CLIP.git
 Evaluated on the **TF-ICON** benchmark (95 samples across `Real-Cartoon` (27), `Real-Painting` (37), and `Real-Sketch` (31)). Place the benchmark directory at `TF-ICON Test Benchmark/` matching the paths in `TF-ICON_json/examples_*.json`. If `mask_bg_fg_fix.png` is not present in each sample folder, generate it via:
 
 ```bash
-python scripts/regenerate_mask_bg_fg.py
+python scripts/regenerate_mask_bg_fg.py --root "TF-ICON Test Benchmark"
 ```
 
-Place each method's generated images under `method_comparison/<MethodName>/` using the standard flat naming `{Split}_{idx:04d}.png` (e.g., `Real-Cartoon_0000.png`), or convert raw method outputs with `standard_format.py`:
+Place each method's generated images under `method_comparison/<MethodName>/` using the standard flat naming `{Split}_{idx:04d}.png` (e.g., `Real-Cartoon_0000.png`). Outputs produced by `eval_tficon.py` in the main StyleCom repository already follow this flat format and can be placed directly under `method_comparison/StyleCom/`.
+
+If you also evaluate external baselines with method-specific directory layouts, `standard_format.py` provides an optional normalization helper (adjust `METHOD_SOURCE_ROOT` in `standard_format.py` to match your local raw result folders):
 
 ```bash
 python standard_format.py --eval-root . --methods tficon,tale,ours_stitch
