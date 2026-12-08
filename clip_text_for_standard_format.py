@@ -203,8 +203,8 @@ def load_openclip(model_name: str, weights_path: Optional[str], device: str):
     if ckpt and os.path.isfile(ckpt):
         if infer_clip_backend(ckpt) == "transformers":
             raise SystemExit(
-                "权重是 HuggingFace CLIP（同目录有 config.json），不能用 OpenCLIP 的 pretrained= 加载。"
-                "请改用: --clip-backend auto  （或 transformers）"
+                "Weights appear to be a Hugging Face CLIP checkpoint (config.json found in the same directory) "
+                "and cannot be loaded with OpenCLIP. Please pass --clip-backend auto or --clip-backend transformers."
             )
         model, _, preprocess = open_clip.create_model_and_transforms(
             model_name, pretrained=ckpt, device=device
@@ -217,7 +217,7 @@ def load_openclip(model_name: str, weights_path: Optional[str], device: str):
             )
             if looks_like_path and not os.path.isfile(weights_path) and not os.path.isdir(weights_path):
                 print(
-                    f"OpenCLIP: missing file/dir {weights_path!r}, fallback pretrained='openai' (先跑着试).",
+                    f"OpenCLIP: missing file/dir {weights_path!r}, falling back to pretrained='openai'.",
                     file=sys.stderr,
                 )
                 pretrained = "openai"
@@ -429,7 +429,7 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
         type=str,
         choices=("auto", "open_clip", "transformers"),
         default=os.environ.get("CLIP_EVAL_BACKEND", "open_clip"),
-        help="open_clip: pretrained=--weights (学弟式本地 .bin)。auto: HF config.json 则 transformers。",
+        help="open_clip: pass --weights to open_clip pretrained=; auto: use transformers if HF config.json is present.",
     )
     p.add_argument("--model", type=str, default="ViT-B-32")
     p.add_argument("--hf-cache", type=str, default=None)

@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
 """
-将各方法原始结果整理为统一扁平命名，便于多指标评测。
+Normalize raw method outputs into a unified flat naming scheme for multi-metric evaluation.
 
-输出根目录（默认 method_comparison）下每个方法一个子文件夹。
-不转码，仅按 manifest id 重命名（shutil.copy2 或 --symlink），
-扩展名与源文件一致，例如：
+Each method is exported to its own subdirectory under the output root (default: method_comparison).
+Files are copied (shutil.copy2) or symlinked (--symlink) without transcoding, preserving the
+original file extension and renaming by manifest ID, e.g.:
 
     Real-Cartoon_0000.png
     Real-Painting_0000.jpg
 
-TF-ICON 原始结果采用全局连续编号：
+TF-ICON raw outputs use a contiguous global index:
     Cartoon : 00000 ~ 00026   (27)
     Painting: 00027 ~ 00063   (37)
     Sketch  : 00064 ~ 00094   (31)
 
-而三个 manifest 内部 id 都各自从 0 开始，因此 TF-ICON 需要 category offset。
+Because each split manifest starts its item IDs at 0, TF-ICON requires a category offset.
 
-用法：
+Usage:
     python standard_format.py --eval-root . --methods tficon --dry-run
     python standard_format.py --eval-root . --methods tficon
     python standard_format.py --eval-root . --methods tficon --overwrite
@@ -56,7 +56,7 @@ OUTPUT_DIR_MAP = {
     "sketch": "output_sketch",
 }
 
-# TF-ICON 原始结果是全局编号，而各 manifest id 是类别内部编号。
+# TF-ICON raw outputs use global indices, while each manifest uses per-category local IDs.
 TFICON_CATEGORY_OFFSET = {
     "Real-Cartoon": 0,
     "Real-Painting": 27,
@@ -76,7 +76,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 # Method configuration
 # ---------------------------------------------------------------------------
 
-# method_key -> 输出子目录名
+# method_key -> output subdirectory name
 METHOD_OUTPUT_SUBDIR: Dict[str, str] = {
     "tale": "TALE",
     "tficon": "TF-ICON",
@@ -87,7 +87,7 @@ METHOD_OUTPUT_SUBDIR: Dict[str, str] = {
     "tficon_stitch_2800": "tficon_outputs_stitch-2800step",
 }
 
-# method_key -> 原始结果目录
+# method_key -> raw source directory
 METHOD_SOURCE_ROOT: Dict[str, str] = {
     "tale": "TALE results",
     "tficon": "TF-ICON_results",
@@ -210,15 +210,13 @@ def resolve_tficon(
     short: str,
 ) -> Optional[str]:
     """
-    TF-ICON 原始结果是全局编号：
+    TF-ICON raw outputs use contiguous global indices:
 
         Cartoon : 00000 ~ 00026
         Painting: 00027 ~ 00063
         Sketch  : 00064 ~ 00094
 
-    但 manifest 内每一类的 item["id"] 都从 0 开始。
-
-    因此：
+    Each split manifest starts item["id"] at 0, so:
         global_idx = category_offset + local_idx
     """
 
@@ -634,7 +632,7 @@ def run_export(
                 dst_name,
             )
 
-            # 检查是否同一源文件被映射到多个输出
+            # Warn if the same source file is mapped to multiple outputs
             src_abs = os.path.abspath(src)
 
             if src_abs in seen_sources:
@@ -696,7 +694,7 @@ def run_export(
         )
         print()
 
-    # 写索引
+    # Write index file
     index_path = os.path.join(
         out_root,
         "standard_format_index.json",
